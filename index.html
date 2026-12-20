@@ -1,4 +1,323 @@
 
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050b16">
+<meta name="description" content="العرباوي لصيانة الهواتف وبيع إكسسوارات الموبايل">
+<title>العرباوي | AL-ARABAWI</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#00baff;--dark:#050b16;--card:#101b2b;--text:#f5f9ff}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,Tahoma,sans-serif;
+ background:var(--dark);color:var(--text);
+ line-height:1.8
+}
+a{text-decoration:none;color:inherit}
+header{
+ position:sticky;top:0;z-index:10;
+ background:#050b16ed;
+ border-bottom:1px solid #17334c;
+ backdrop-filter:blur(12px)
+}
+.container{width:90%;max-width:1150px;margin:auto}
+nav{
+ min-height:75px;display:flex;align-items:center;
+ justify-content:space-between;gap:15px
+}
+.logo{font-size:25px;font-weight:bold;color:white}
+.logo span{color:var(--blue)}
+.links{display:flex;gap:22px;align-items:center}
+.links a:hover{color:var(--blue)}
+.menu{
+ display:none;background:transparent;color:white;
+ border:1px solid #34506a;padding:7px 13px;
+ border-radius:9px;font-size:22px
+}
+.btn{
+ display:inline-block;background:var(--blue);
+ color:#00111e;padding:12px 23px;
+ border-radius:10px;font-weight:bold;
+ transition:.2s;border:0;cursor:pointer
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 20px #00baff66}
+.hero{
+ min-height:570px;display:flex;align-items:center;
+ background:
+ radial-gradient(ellipse at 15% 40%,#003c6b77,transparent 48%),
+ linear-gradient(120deg,#050b16,#0b1b30);
+ padding:75px 0
+}
+.hero-content{max-width:720px}
+.tag{
+ display:inline-block;color:var(--blue);
+ border:1px solid #007eae;border-radius:30px;
+ padding:5px 15px;margin-bottom:18px
+}
+.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.3}
+.hero h1 span{color:var(--blue);text-shadow:0 0 25px #00baff66}
+.hero p{color:#b9c9da;font-size:18px;margin:20px 0 28px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn-outline{
+ display:inline-block;border:1px solid var(--blue);
+ color:var(--blue);padding:11px 22px;border-radius:10px
+}
+section{padding:75px 0}
+.heading{text-align:center;margin-bottom:38px}
+.heading h2{font-size:32px}
+.heading h2 span{color:var(--blue)}
+.heading p{color:#9aafc4;margin-top:8px}
+.cards{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:20px
+}
+.card{
+ background:var(--card);border:1px solid #1b3852;
+ border-radius:17px;padding:25px;
+ transition:.25s
+}
+.card:hover{transform:translateY(-6px);border-color:var(--blue)}
+.emoji{font-size:38px;margin-bottom:10px}
+.card h3{font-size:21px;margin-bottom:9px}
+.card p{color:#aebfd0;font-size:15px}
+.about{
+ background:#091426;border-top:1px solid #142d46;
+ border-bottom:1px solid #142d46
+}
+.about-content{
+ display:grid;grid-template-columns:1fr 1fr;
+ align-items:center;gap:40px
+}
+.about h2{font-size:34px;margin-bottom:15px}
+.about h2 span{color:var(--blue)}
+.about p{color:#b6c6d6;margin-bottom:15px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.feature{background:#10243a;padding:13px;border-radius:10px}
+.feature b{color:var(--blue)}
+.shop-visual{
+ min-height:280px;border:1px solid #0878a8;
+ border-radius:22px;background:
+ radial-gradient(circle,#07517a55,transparent 65%),
+ #071322;display:flex;align-items:center;
+ justify-content:center;text-align:center;
+ box-shadow:0 0 35px #00baff18
+}
+.shop-visual .emoji{font-size:85px}
+.products{background:#050b16}
+.product-card{text-align:center}
+.product-card .emoji{font-size:48px}
+.contact-box{
+ background:linear-gradient(130deg,#0c2944,#0a1425);
+ border:1px solid #12618a;border-radius:20px;
+ padding:35px;text-align:center
+}
+.contact-box p{color:#b7c9d9;margin:10px 0 23px}
+.contact-info{
+ display:flex;justify-content:center;
+ gap:15px;flex-wrap:wrap;margin-top:20px
+}
+.contact-info div{background:#101f31;padding:12px 18px;border-radius:10px}
+footer{
+ border-top:1px solid #17334c;
+ padding:25px 0;text-align:center;color:#8fa5ba
+}
+footer span{color:var(--blue)}
+@media(max-width:750px){
+ .menu{display:block}
+ .links{
+ display:none;position:absolute;top:75px;right:0;left:0;
+ background:#091426;padding:20px;
+ flex-direction:column;align-items:stretch;
+ border-bottom:1px solid #17334c
+ }
+ .links.open{display:flex}
+ .links a{padding:7px}
+ .cards{grid-template-columns:1fr}
+ .about-content{grid-template-columns:1fr}
+ .hero{min-height:480px}
+ .hero p{font-size:16px}
+ section{padding:55px 0}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="container">
+  <nav>
+   <a href="#home" class="logo">العرباوي <span>AL-ARABAWI</span></a>
+   <button class="menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+   <div class="links" id="navLinks">
+    <a href="#home">الرئيسية</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#about">من نحن</a>
+    <a href="#products">منتجاتنا</a>
+    <a href="#contact">تواصل معنا</a>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="tag">مرحباً بكم في العرباوي</div>
+   <h1>العرباوي<br><span>عالم صيانة الموبايلات</span></h1>
+   <p>
+    خبرة واهتمام في صيانة الهواتف المحمولة،
+    وإكسسوارات الموبايل، وحلول تقنية تساعدك
+    تحافظ على جهازك بأفضل حالة.
+   </p>
+   <div class="hero-buttons">
+    <a class="btn" href="#services">اكتشف خدماتنا</a>
+    <a class="btn-outline" href="#contact">تواصل معنا</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="container">
+  <div class="heading">
+   <h2>خدمات <span>العرباوي</span></h2>
+   <p>كل ما يحتاجه هاتفك في مكان واحد</p>
+  </div>
+  <div class="cards">
+   <article class="card">
+    <div class="emoji">🔧</div>
+    <h3>صيانة الموبايلات</h3>
+    <p>فحص وإصلاح أعطال الهواتف ومتابعة حالة الجهاز بعناية.</p>
+   </article>
+   <article class="card">
+    <div class="emoji">🔬</div>
+    <h3>الصيانة الدقيقة</h3>
+    <p>أدوات متخصصة وميكروسكوب لأعمال الصيانة الدقيقة.</p>
+   </article>
+   <article class="card">
+    <div class="emoji">🛡️</div>
+    <h3>حماية الشاشة</h3>
+    <p>اسكرينات وحلول لحماية شاشة هاتفك من الخدوش والصدمات.</p>
+   </article>
+   <article class="card">
+    <div class="emoji">📱</div>
+    <h3>جرابات الموبايل</h3>
+    <p>اختيارات متنوعة من الجرابات لحماية هاتفك وإظهار أناقته.</p>
+   </article>
+   <article class="card">
+    <div class="emoji">🔌</div>
+    <h3>الشواحن والكابلات</h3>
+    <p>إكسسوارات الشحن وملحقات الموبايل.</p>
+   </article>
+   <article class="card">
+    <div class="emoji">💻</div>
+    <h3>حلول تقنية</h3>
+    <p>مساعدة في تشخيص مشكلات الهاتف وتقديم الحلول المناسبة.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="container about-content">
+  <div>
+   <h2>من نحن؟ <span>العرباوي</span></h2>
+   <p>
+    العرباوي وجهتك لصيانة الموبايلات والإكسسوارات.
+    نهتم بجودة الخدمة، والدقة في العمل،
+    ومساعدة كل عميل في الوصول للحل المناسب.
+   </p>
+   <div class="features">
+    <div class="feature">✓ <b>اهتمام بالتفاصيل</b></div>
+    <div class="feature">✓ <b>أدوات متخصصة</b></div>
+    <div class="feature">✓ <b>خدمة باهتمام</b></div>
+    <div class="feature">✓ <b>حلول متنوعة</b></div>
+   </div>
+  </div>
+  <div class="shop-visual">
+   <div>
+    <div class="emoji">📱</div>
+    <h2>العرباوي</h2>
+    <p>AL-ARABAWI MOBILE SERVICE</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="products" id="products">
+ <div class="container">
+  <div class="heading">
+   <h2>منتجات <span>العرباوي</span></h2>
+   <p>ملحقات واختيارات لهاتفك</p>
+  </div>
+  <div class="cards">
+   <article class="card product-card">
+    <div class="emoji">📱</div>
+    <h3>جرابات</h3>
+    <p>حماية وأناقة لموبايلك.</p>
+   </article>
+   <article class="card product-card">
+    <div class="emoji">🛡️</div>
+    <h3>اسكرينات</h3>
+    <p>حماية إضافية للشاشة.</p>
+   </article>
+   <article class="card product-card">
+    <div class="emoji">🔋</div>
+    <h3>شواحن وكابلات</h3>
+    <p>ملحقات الشحن للموبايل.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="contact-box">
+   <div class="emoji">💬</div>
+   <h2>يسعدنا تواصلك معنا</h2>
+   <p>للاستفسار عن الصيانة أو المنتجات، تواصل مع العرباوي.</p>
+   <a class="btn" href="mailto:">راسلنا عبر البريد الإلكتروني</a>
+   <div class="contact-info">
+    <div>📍 محل العرباوي</div>
+    <div>📱 خدمة صيانة الموبايلات</div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <p>© <span id="year"></span> العرباوي AL-ARABAWI — جميع الحقوق محفوظة</p>
+ </div>
+</footer>
+
+<script>
+const menuBtn=document.getElementById("menuBtn");
+const navLinks=document.getElementById("navLinks");
+
+menuBtn.addEventListener("click",()=>{
+ navLinks.classList.toggle("open");
+});
+
+navLinks.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  navLinks.classList.remove("open");
+ });
+});
+
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
