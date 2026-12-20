@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050b18">
+<title>العرباوي | AL-ARABAWI</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Tahoma,sans-serif;background:#050b18;color:#f4f8ff;line-height:1.8}
+:root{--blue:#00baff}
+header{position:sticky;top:0;z-index:5;background:#081426;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #16456b}
+.logo{font-size:25px;font-weight:bold;color:var(--blue);text-shadow:0 0 15px #00aaff}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px}
+nav a:hover{color:var(--blue)}
+button,.btn{background:var(--blue);color:#00111d;padding:12px 20px;border:0;border-radius:9px;font-weight:bold;text-decoration:none;cursor:pointer}
+.hero{min-height:490px;padding:85px 6%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse,#12416b,#071529 55%,#050b18)}
+.hero h1{font-size:clamp(35px,8vw,65px)}
+.hero h1 span{color:var(--blue);text-shadow:0 0 20px #008dff}
+.hero p{max-width:650px;color:#c2d4e8;margin:20px 0 28px}
+section{padding:60px 6%}
+.heading{text-align:center;margin-bottom:32px}
+.heading h2{font-size:29px;color:var(--blue)}
+.heading p{color:#9cb1c9}
+.about{background:#091426}
+.about-content{max-width:850px;margin:auto;text-align:center;color:#c8d8eb}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:#0d1930;padding:25px;border:1px solid #173653;border-radius:15px;transition:.2s}
+.card:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:0 0 20px #007bba35}
+.emoji{font-size:42px}
+.card h3{color:var(--blue);margin:10px 0}
+.card p{color:#bdcbe0;font-size:14px}
+.story{background:linear-gradient(135deg,#092444,#071225)}
+.story-box{max-width:750px;margin:auto;text-align:center;padding:30px;background:#0b1a30;border:1px solid #087dbb;border-radius:18px}
+.story-box h3{color:var(--blue);margin:10px}
+.story-box p{color:#c6d6e8;margin-bottom:18px}
+.library-item{background:#101f36;padding:20px;border-radius:12px;text-align:center;border:1px solid #203d5e}
+.library-item h3{color:var(--blue)}
+.contact{text-align:center;background:#091426}
+footer{text-align:center;padding:25px;color:#8da7c2;border-top:1px solid #173653}
+@media(max-width:600px){header{justify-content:center;gap:12px}nav{justify-content:center}.hero{min-height:420px}section{padding:45px 5%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">العرباوي</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#about">من نحن</a>
+<a href="#services">الخدمات</a>
+<a href="#anime">الأنيمي</a>
+<a href="#library">المكتبة</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
+<button onclick="toggleLang()" id="langBtn">English</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+<h1>مرحباً بك في <span>العرباوي</span></h1>
+<p>عالم التكنولوجيا والإبداع وصيانة الهواتف والأنيمي. اكتشف عالم العرباوي مع عودة العرباوي ومساعده رفيق.</p>
+<a href="#services" class="btn">اكتشف الموقع</a>
+</section>
+
+<section class="about" id="about">
+<div class="heading"><h2>عن العرباوي</h2><p>التكنولوجيا بروح الإبداع</p></div>
+<div class="about-content">
+<p>العرباوي AL-ARABAWI مساحة تجمع بين عالم صيانة الهواتف والتكنولوجيا والمحتوى الإبداعي والأنيمي. هدفنا تقديم تجربة مميزة وسهلة لكل زائر.</p>
+</div>
+</section>
+
+<section id="services">
+<div class="heading"><h2>خدماتنا</h2><p>كل ما تحتاجه في مكان واحد</p></div>
+<div class="cards">
+<div class="card"><div class="emoji">📱</div><h3>صيانة الموبايلات</h3><p>صيانة وإصلاح الهواتف ومتابعة الأعطال والحلول التقنية.</p></div>
+<div class="card"><div class="emoji">🛡️</div><h3>إكسسوارات</h3><p>جرابات واسكرينات وشواحن ومستلزمات الهواتف.</p></div>
+<div class="card"><div class="emoji">💻</div><h3>التكنولوجيا</h3><p>معلومات وشروحات ونصائح تقنية مفيدة.</p></div>
+<div class="card"><div class="emoji">🎬</div><h3>عالم الأنيمي</h3><p>شاهد مغامرات العرباوي ورفيق في عالم الصيانة.</p></div>
+</div>
+</section>
+
+<section class="story" id="anime">
+<div class="heading"><h2>مغامرات في محل الصيانة</h2><p>عالم عودة العرباوي ورفيق</p></div>
+<div class="story-box">
+<div class="emoji">🤖 📱</div>
+<h3>رفيق – المساعد الذكي</h3>
+<p>استعد لمغامرات مضحكة ومعلومات مفيدة عن الهواتف والصيانة مع عودة العرباوي وصديقه الوفي رفيق.</p>
+<p><strong>الحلقة الأولى: سر البطارية الحزينة</strong></p>
+<button onclick="alert('سيتم إضافة الحلقات قريباً')">مشاهدة الحلقات</button>
+</div>
+</section>
+
+<section id="library">
+<div class="heading"><h2>مكتبة العرباوي</h2><p>مساحة المحتوى والملفات والإبداعات</p></div>
+<div class="cards">
+<div class="library-item"><div class="emoji">🎥</div><h3>الفيديوهات</h3><p>محتوى العرباوي المرئي.</p></div>
+<div class="library-item"><div class="emoji">🖼️</div><h3>الصور</h3><p>معرض الصور والتصميمات.</p></div>
+<div class="library-item"><div class="emoji">📚</div><h3>المقالات</h3><p>المعلومات والشروحات التقنية.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="heading"><h2>تواصل معنا</h2><p>يسعدنا تواجدك في عالم العرباوي</p></div>
+<p style="color:#c4d7ed;margin-bottom:20px">تابعنا على منصات التواصل الاجتماعي.</p>
+<a class="btn" href="https://www.facebook.com/" target="_blank">Facebook</a>
+<a class="btn" href="https://www.youtube.com/" target="_blank">YouTube</a>
+<a class="btn" href="https://www.tiktok.com/" target="_blank">TikTok</a>
+</section>
+
+<section id="admin">
+<div class="heading"><h2>إدارة الموقع</h2><p>لوحة إدارة العرباوي</p></div>
+<div class="story-box">
+<div class="emoji">🔐</div>
+<h3>عودة العرباوي – مدير الموقع</h3>
+<p>سيتم ربط تسجيل الدخول ولوحة الإدارة الآمنة وقاعدة البيانات في مرحلة إعداد النظام الخلفي.</p>
+<p>هذه نسخة الواجهة الأولية وليست نظام تسجيل دخول فعلياً.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<p>© 2026 AL-ARABAWI | جميع الحقوق محفوظة</p>
+<p>صنع بكل إبداع ❤️ في العرباوي</p>
+</footer>
+
+<script>
+let english=false;
+function toggleLang(){
+english=!english;
+document.getElementById('langBtn').textContent=english?'العربية':'English';
+document.documentElement.lang=english?'en':'ar';
+document.documentElement.dir=english?'ltr':'rtl';
+const ar=['الرئيسية','من نحن','الخدمات','الأنيمي','المكتبة','تواصل معنا'];
+const en=['Home','About','Services','Anime','Library','Contact'];
+document.querySelectorAll('nav a').forEach((a,i)=>a.textContent=english?en[i]:ar[i]);
+document.querySelector('.hero h1').innerHTML=english?'Welcome to <span>AL-ARABAWI</span>':'مرحباً بك في <span>العرباوي</span>';
+document.querySelector('.hero p').textContent=english?'Technology, creativity, mobile repair and anime. Discover Al-Arabawi with Ouda and Rafiq.':'عالم التكنولوجيا والإبداع وصيانة الهواتف والأنيمي. اكتشف عالم العرباوي مع عودة العرباوي ومساعده رفيق.';
+}
+</script>
+</body>
+</html>
