@@ -1,164 +1,174 @@
 
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#050b16">
-<meta name="description" content="العرباوي لصيانة الهواتف وبيع إكسسوارات الموبايل">
 <title>العرباوي | AL-ARABAWI</title>
-
 <style>
+:root{
+ --blue:#00baff;
+ --dark:#050b16;
+ --card:#101d30;
+ --text:#f4f8ff;
+ --muted:#a9bbd0;
+ --border:#1b3855;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--blue:#00baff;--dark:#050b16;--card:#101b2b;--text:#f5f9ff}
-html{scroll-behavior:smooth}
 body{
  font-family:Arial,Tahoma,sans-serif;
  background:var(--dark);color:var(--text);
- line-height:1.8
+ line-height:1.8;min-height:100vh
 }
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
 a{text-decoration:none;color:inherit}
+.container{width:92%;max-width:1150px;margin:auto}
 header{
- position:sticky;top:0;z-index:10;
- background:#050b16ed;
- border-bottom:1px solid #17334c;
- backdrop-filter:blur(12px)
+ position:sticky;top:0;z-index:20;
+ background:#050b16ed;backdrop-filter:blur(12px);
+ border-bottom:1px solid var(--border)
 }
-.container{width:90%;max-width:1150px;margin:auto}
 nav{
  min-height:75px;display:flex;align-items:center;
  justify-content:space-between;gap:15px
 }
-.logo{font-size:25px;font-weight:bold;color:white}
+.logo{font-size:25px;font-weight:bold}
 .logo span{color:var(--blue)}
-.links{display:flex;gap:22px;align-items:center}
-.links a:hover{color:var(--blue)}
+.navlinks{display:flex;gap:20px;align-items:center}
+.navlinks a:hover{color:var(--blue)}
 .menu{
- display:none;background:transparent;color:white;
- border:1px solid #34506a;padding:7px 13px;
- border-radius:9px;font-size:22px
+ display:none;background:#14243a;color:white;
+ border:1px solid var(--border);padding:8px 13px;
+ border-radius:9px
 }
 .btn{
- display:inline-block;background:var(--blue);
- color:#00111e;padding:12px 23px;
- border-radius:10px;font-weight:bold;
- transition:.2s;border:0;cursor:pointer
+ border:0;border-radius:10px;padding:12px 20px;
+ background:var(--blue);color:#00111c;font-weight:bold
 }
-.btn:hover{transform:translateY(-3px);box-shadow:0 0 20px #00baff66}
+.btn-outline{
+ border:1px solid var(--blue);border-radius:10px;
+ padding:11px 20px;color:var(--blue);display:inline-block
+}
 .hero{
- min-height:570px;display:flex;align-items:center;
+ padding:85px 0 75px;
  background:
- radial-gradient(ellipse at 15% 40%,#003c6b77,transparent 48%),
- linear-gradient(120deg,#050b16,#0b1b30);
- padding:75px 0
+ radial-gradient(ellipse at 15% 40%,#00528a66,transparent 50%),
+ linear-gradient(120deg,#050b16,#0c1c32);
 }
-.hero-content{max-width:720px}
+.hero-content{max-width:760px}
 .tag{
  display:inline-block;color:var(--blue);
- border:1px solid #007eae;border-radius:30px;
+ border:1px solid #087eaf;border-radius:30px;
  padding:5px 15px;margin-bottom:18px
 }
 .hero h1{font-size:clamp(38px,7vw,68px);line-height:1.3}
 .hero h1 span{color:var(--blue);text-shadow:0 0 25px #00baff66}
-.hero p{color:#b9c9da;font-size:18px;margin:20px 0 28px}
-.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
-.btn-outline{
- display:inline-block;border:1px solid var(--blue);
- color:var(--blue);padding:11px 22px;border-radius:10px
-}
-section{padding:75px 0}
-.heading{text-align:center;margin-bottom:38px}
+.hero p{color:var(--muted);font-size:18px;margin:20px 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:65px 0}
+.heading{text-align:center;margin-bottom:35px}
 .heading h2{font-size:32px}
 .heading h2 span{color:var(--blue)}
-.heading p{color:#9aafc4;margin-top:8px}
+.heading p{color:var(--muted);margin-top:7px}
 .cards{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:20px
+ display:grid;grid-template-columns:repeat(3,1fr);gap:18px
 }
 .card{
- background:var(--card);border:1px solid #1b3852;
- border-radius:17px;padding:25px;
- transition:.25s
+ background:var(--card);border:1px solid var(--border);
+ border-radius:17px;padding:24px;transition:.2s
 }
-.card:hover{transform:translateY(-6px);border-color:var(--blue)}
-.emoji{font-size:38px;margin-bottom:10px}
-.card h3{font-size:21px;margin-bottom:9px}
-.card p{color:#aebfd0;font-size:15px}
-.about{
- background:#091426;border-top:1px solid #142d46;
- border-bottom:1px solid #142d46
+.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.emoji{font-size:39px;margin-bottom:8px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.studio{background:#091426;border-block:1px solid var(--border)}
+.studio-box{
+ max-width:850px;margin:auto;padding:25px;
+ background:#101d30;border:1px solid var(--border);
+ border-radius:18px
 }
-.about-content{
- display:grid;grid-template-columns:1fr 1fr;
- align-items:center;gap:40px
+label{display:block;margin:13px 0 6px;color:#dceaff}
+input,textarea,select{
+ width:100%;padding:13px;border-radius:10px;
+ background:#071322;color:white;
+ border:1px solid #29445f;outline:none
 }
-.about h2{font-size:34px;margin-bottom:15px}
-.about h2 span{color:var(--blue)}
-.about p{color:#b6c6d6;margin-bottom:15px}
-.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.feature{background:#10243a;padding:13px;border-radius:10px}
-.feature b{color:var(--blue)}
-.shop-visual{
- min-height:280px;border:1px solid #0878a8;
- border-radius:22px;background:
- radial-gradient(circle,#07517a55,transparent 65%),
- #071322;display:flex;align-items:center;
- justify-content:center;text-align:center;
- box-shadow:0 0 35px #00baff18
-}
-.shop-visual .emoji{font-size:85px}
-.products{background:#050b16}
-.product-card{text-align:center}
-.product-card .emoji{font-size:48px}
-.contact-box{
+textarea{min-height:115px;resize:vertical}
+input:focus,textarea:focus,select:focus{border-color:var(--blue)}
+.studio-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rafiq{
  background:linear-gradient(130deg,#0c2944,#0a1425);
- border:1px solid #12618a;border-radius:20px;
- padding:35px;text-align:center
+ border:1px solid #087dbb;border-radius:20px;
+ padding:28px;text-align:center
 }
-.contact-box p{color:#b7c9d9;margin:10px 0 23px}
-.contact-info{
- display:flex;justify-content:center;
- gap:15px;flex-wrap:wrap;margin-top:20px
+.robot{font-size:75px;display:inline-block}
+.rafiq h3{color:var(--blue);font-size:25px}
+.rafiq p{color:var(--muted);margin:8px 0 18px}
+.progress-wrap{
+ height:13px;background:#26364b;border-radius:20px;
+ overflow:hidden;margin:18px 0
 }
-.contact-info div{background:#101f31;padding:12px 18px;border-radius:10px}
+.progress{
+ height:100%;width:0;background:var(--blue);
+ transition:width .25s;border-radius:20px
+}
+.status{color:var(--muted);font-size:14px}
+.complete .robot{animation:jump .6s infinite alternate}
+@keyframes jump{to{transform:translateY(-16px) rotate(5deg)}}
+.heart{position:fixed;pointer-events:none;z-index:50;
+ animation:heart 1.7s ease-out forwards;font-size:25px}
+@keyframes heart{
+ from{opacity:1;transform:translateY(0) scale(.6)}
+ to{opacity:0;transform:translateY(-150px) scale(1.5)}
+}
+.library-item{text-align:center}
+.empty{
+ color:var(--muted);text-align:center;padding:20px;
+ border:1px dashed #34506a;border-radius:12px
+}
+.project{
+ padding:13px;margin-top:10px;border-radius:10px;
+ background:#091629;border:1px solid var(--border)
+}
+.notice{
+ color:#a9bbd0;background:#0a1728;
+ border:1px solid #29445f;border-radius:12px;
+ padding:14px;margin-top:20px;font-size:13px
+}
 footer{
- border-top:1px solid #17334c;
- padding:25px 0;text-align:center;color:#8fa5ba
+ text-align:center;color:#8da5bd;
+ border-top:1px solid var(--border);padding:25px
 }
-footer span{color:var(--blue)}
 @media(max-width:750px){
  .menu{display:block}
- .links{
+ .navlinks{
  display:none;position:absolute;top:75px;right:0;left:0;
  background:#091426;padding:20px;
- flex-direction:column;align-items:stretch;
- border-bottom:1px solid #17334c
+ flex-direction:column;align-items:stretch
  }
- .links.open{display:flex}
- .links a{padding:7px}
+ .navlinks.open{display:flex}
  .cards{grid-template-columns:1fr}
- .about-content{grid-template-columns:1fr}
- .hero{min-height:480px}
- .hero p{font-size:16px}
- section{padding:55px 0}
+ .studio-row{grid-template-columns:1fr}
+ .hero{padding:65px 0}
+ section{padding:48px 0}
 }
 </style>
 </head>
-
 <body>
 
 <header>
  <div class="container">
   <nav>
-   <a href="#home" class="logo">العرباوي <span>AL-ARABAWI</span></a>
-   <button class="menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
-   <div class="links" id="navLinks">
+   <a class="logo" href="#home">العرباوي <span>AL-ARABAWI</span></a>
+   <button class="menu" id="menuBtn">☰</button>
+   <div class="navlinks" id="navLinks">
     <a href="#home">الرئيسية</a>
-    <a href="#services">خدماتنا</a>
-    <a href="#about">من نحن</a>
-    <a href="#products">منتجاتنا</a>
-    <a href="#contact">تواصل معنا</a>
+    <a href="#services">أدوات الإبداع</a>
+    <a href="#studio">استوديو التصميم</a>
+    <a href="#rafiq">رفيق</a>
+    <a href="#library">مكتبتي</a>
    </div>
   </nav>
  </div>
@@ -168,16 +178,16 @@ footer span{color:var(--blue)}
 <section class="hero" id="home">
  <div class="container">
   <div class="hero-content">
-   <div class="tag">مرحباً بكم في العرباوي</div>
-   <h1>العرباوي<br><span>عالم صيانة الموبايلات</span></h1>
+   <div class="tag">مرحباً بك في عالم العرباوي الإبداعي</div>
+   <h1>أطلق خيالك مع<br><span>العرباوي</span></h1>
    <p>
-    خبرة واهتمام في صيانة الهواتف المحمولة،
-    وإكسسوارات الموبايل، وحلول تقنية تساعدك
-    تحافظ على جهازك بأفضل حالة.
+    منصتك للإبداع وصناعة المحتوى.
+    صمم الفيديوهات والصور والصوت والقصص،
+    واستعن برفيق لمساعدتك في رحلتك الإبداعية.
    </p>
-   <div class="hero-buttons">
-    <a class="btn" href="#services">اكتشف خدماتنا</a>
-    <a class="btn-outline" href="#contact">تواصل معنا</a>
+   <div class="actions">
+    <a href="#studio" class="btn">ابدأ مشروعك</a>
+    <a href="#services" class="btn-outline">اكتشف الأدوات</a>
    </div>
   </div>
  </div>
@@ -186,116 +196,123 @@ footer span{color:var(--blue)}
 <section id="services">
  <div class="container">
   <div class="heading">
-   <h2>خدمات <span>العرباوي</span></h2>
-   <p>كل ما يحتاجه هاتفك في مكان واحد</p>
+   <h2>عالم <span>الإبداع</span></h2>
+   <p>كل أدوات صناعة المحتوى في مكان واحد</p>
   </div>
   <div class="cards">
    <article class="card">
-    <div class="emoji">🔧</div>
-    <h3>صيانة الموبايلات</h3>
-    <p>فحص وإصلاح أعطال الهواتف ومتابعة حالة الجهاز بعناية.</p>
+    <div class="emoji">🎬</div>
+    <h3>تصميم الفيديو</h3>
+    <p>مساحة لإنشاء أفكار الفيديوهات والمشاهد والقصص.</p>
    </article>
    <article class="card">
-    <div class="emoji">🔬</div>
-    <h3>الصيانة الدقيقة</h3>
-    <p>أدوات متخصصة وميكروسكوب لأعمال الصيانة الدقيقة.</p>
+    <div class="emoji">🖼️</div>
+    <h3>تصميم الصور</h3>
+    <p>إنشاء أفكار الصور والتصميمات وتعديلها.</p>
    </article>
    <article class="card">
-    <div class="emoji">🛡️</div>
-    <h3>حماية الشاشة</h3>
-    <p>اسكرينات وحلول لحماية شاشة هاتفك من الخدوش والصدمات.</p>
+    <div class="emoji">🎙️</div>
+    <h3>استوديو الصوت</h3>
+    <p>تجهيز أفكار التسجيل والتعليق الصوتي.</p>
    </article>
    <article class="card">
-    <div class="emoji">📱</div>
-    <h3>جرابات الموبايل</h3>
-    <p>اختيارات متنوعة من الجرابات لحماية هاتفك وإظهار أناقته.</p>
+    <div class="emoji">✍️</div>
+    <h3>كتابة القصص</h3>
+    <p>كتابة السيناريوهات والحوار والشخصيات.</p>
    </article>
    <article class="card">
-    <div class="emoji">🔌</div>
-    <h3>الشواحن والكابلات</h3>
-    <p>إكسسوارات الشحن وملحقات الموبايل.</p>
+    <div class="emoji">🤖</div>
+    <h3>المساعد رفيق</h3>
+    <p>مساعدك في تنظيم أفكارك وتجهيز مشاريعك.</p>
    </article>
    <article class="card">
-    <div class="emoji">💻</div>
-    <h3>حلول تقنية</h3>
-    <p>مساعدة في تشخيص مشكلات الهاتف وتقديم الحلول المناسبة.</p>
+    <div class="emoji">📁</div>
+    <h3>إدارة المشاريع</h3>
+    <p>تنظيم أعمالك ومتابعة مشاريعك الإبداعية.</p>
    </article>
   </div>
  </div>
 </section>
 
-<section class="about" id="about">
- <div class="container about-content">
-  <div>
-   <h2>من نحن؟ <span>العرباوي</span></h2>
-   <p>
-    العرباوي وجهتك لصيانة الموبايلات والإكسسوارات.
-    نهتم بجودة الخدمة، والدقة في العمل،
-    ومساعدة كل عميل في الوصول للحل المناسب.
-   </p>
-   <div class="features">
-    <div class="feature">✓ <b>اهتمام بالتفاصيل</b></div>
-    <div class="feature">✓ <b>أدوات متخصصة</b></div>
-    <div class="feature">✓ <b>خدمة باهتمام</b></div>
-    <div class="feature">✓ <b>حلول متنوعة</b></div>
-   </div>
-  </div>
-  <div class="shop-visual">
-   <div>
-    <div class="emoji">📱</div>
-    <h2>العرباوي</h2>
-    <p>AL-ARABAWI MOBILE SERVICE</p>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="products" id="products">
+<section class="studio" id="studio">
  <div class="container">
   <div class="heading">
-   <h2>منتجات <span>العرباوي</span></h2>
-   <p>ملحقات واختيارات لهاتفك</p>
+   <h2>استوديو <span>التصميم</span></h2>
+   <p>ابدأ بتحديد نوع العمل ووصف فكرتك</p>
   </div>
-  <div class="cards">
-   <article class="card product-card">
-    <div class="emoji">📱</div>
-    <h3>جرابات</h3>
-    <p>حماية وأناقة لموبايلك.</p>
-   </article>
-   <article class="card product-card">
-    <div class="emoji">🛡️</div>
-    <h3>اسكرينات</h3>
-    <p>حماية إضافية للشاشة.</p>
-   </article>
-   <article class="card product-card">
-    <div class="emoji">🔋</div>
-    <h3>شواحن وكابلات</h3>
-    <p>ملحقات الشحن للموبايل.</p>
-   </article>
+  <div class="studio-box">
+   <label for="workType">نوع المشروع</label>
+   <select id="workType">
+    <option value="فيديو">🎬 فيديو</option>
+    <option value="صورة">🖼️ صورة</option>
+    <option value="صوت">🎙️ صوت</option>
+    <option value="قصة وسيناريو">✍️ قصة وسيناريو</option>
+   </select>
+
+   <label for="projectName">اسم المشروع</label>
+   <input id="projectName" placeholder="اكتب اسم مشروعك">
+
+   <label for="idea">اشرح فكرتك</label>
+   <textarea id="idea" placeholder="اكتب هنا وصف العمل الذي تريد إنشاءه..."></textarea>
+
+   <div style="margin-top:20px;text-align:center">
+    <button class="btn" id="prepareBtn">إرسال الفكرة إلى رفيق</button>
+   </div>
+   <div class="notice">
+    هذه واجهة تجريبية. إنشاء الملفات الفعلية يحتاج ربط خدمات الذكاء الاصطناعي والتخزين بالموقع.
+   </div>
   </div>
  </div>
 </section>
 
-<section id="contact">
+<section id="rafiq">
  <div class="container">
-  <div class="contact-box">
-   <div class="emoji">💬</div>
-   <h2>يسعدنا تواصلك معنا</h2>
-   <p>للاستفسار عن الصيانة أو المنتجات، تواصل مع العرباوي.</p>
-   <a class="btn" href="mailto:">راسلنا عبر البريد الإلكتروني</a>
-   <div class="contact-info">
-    <div>📍 محل العرباوي</div>
-    <div>📱 خدمة صيانة الموبايلات</div>
+  <div class="heading">
+   <h2>المساعد <span>رفيق</span></h2>
+   <p>صديقك الذكي في عالم العرباوي</p>
+  </div>
+  <div class="rafiq" id="rafiqBox">
+   <div class="robot" id="robot">🤖</div>
+   <h3 id="rafiqTitle">أهلاً بك! أنا رفيق</h3>
+   <p id="rafiqMessage">اكتب فكرتك في الاستوديو وسأساعدك في تجهيز مشروعك.</p>
+   <div class="progress-wrap">
+    <div class="progress" id="progress"></div>
    </div>
+   <div class="status" id="status">في انتظار مشروعك</div>
+  </div>
+ </div>
+</section>
+
+<section id="library">
+ <div class="container">
+  <div class="heading">
+   <h2>مكتبتي <span>ومشاريعي</span></h2>
+   <p>مشاريعك التجريبية المحفوظة على هذا الجهاز</p>
+  </div>
+  <div id="projects">
+   <div class="empty">لم تضف أي مشاريع بعد.</div>
+  </div>
+  <p class="notice">
+   الحفظ هنا محلي على الجهاز والمتصفح فقط. سيتم ربط الحسابات وقاعدة البيانات لاحقاً.
+  </p>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="rafiq">
+   <div class="emoji">🌟</div>
+   <h2>العرباوي — عالم بلا حدود</h2>
+   <p>ابدأ فكرتك، ودع رفيق يساعدك على تنظيم رحلتك الإبداعية.</p>
+   <a href="#studio" class="btn">ابدأ الآن</a>
   </div>
  </div>
 </section>
 </main>
 
 <footer>
- <div class="container">
-  <p>© <span id="year"></span> العرباوي AL-ARABAWI — جميع الحقوق محفوظة</p>
- </div>
+ <p>© <span id="year"></span> العرباوي AL-ARABAWI</p>
+ <p>صنع بكل إبداع ❤️</p>
 </footer>
 
 <script>
@@ -307,156 +324,100 @@ menuBtn.addEventListener("click",()=>{
 });
 
 navLinks.querySelectorAll("a").forEach(link=>{
- link.addEventListener("click",()=>{
-  navLinks.classList.remove("open");
- });
+ link.addEventListener("click",()=>navLinks.classList.remove("open"));
 });
 
 document.getElementById("year").textContent=new Date().getFullYear();
-</script>
 
-</body>
-</html>
+const prepareBtn=document.getElementById("prepareBtn");
+const progress=document.getElementById("progress");
+const statusText=document.getElementById("status");
+const rafiqBox=document.getElementById("rafiqBox");
+const robot=document.getElementById("robot");
 
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050b18">
-<title>العرباوي | AL-ARABAWI</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,Tahoma,sans-serif;background:#050b18;color:#f4f8ff;line-height:1.8}
-:root{--blue:#00baff}
-header{position:sticky;top:0;z-index:5;background:#081426;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #16456b}
-.logo{font-size:25px;font-weight:bold;color:var(--blue);text-shadow:0 0 15px #00aaff}
-nav{display:flex;gap:14px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:13px}
-nav a:hover{color:var(--blue)}
-button,.btn{background:var(--blue);color:#00111d;padding:12px 20px;border:0;border-radius:9px;font-weight:bold;text-decoration:none;cursor:pointer}
-.hero{min-height:490px;padding:85px 6%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse,#12416b,#071529 55%,#050b18)}
-.hero h1{font-size:clamp(35px,8vw,65px)}
-.hero h1 span{color:var(--blue);text-shadow:0 0 20px #008dff}
-.hero p{max-width:650px;color:#c2d4e8;margin:20px 0 28px}
-section{padding:60px 6%}
-.heading{text-align:center;margin-bottom:32px}
-.heading h2{font-size:29px;color:var(--blue)}
-.heading p{color:#9cb1c9}
-.about{background:#091426}
-.about-content{max-width:850px;margin:auto;text-align:center;color:#c8d8eb}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:#0d1930;padding:25px;border:1px solid #173653;border-radius:15px;transition:.2s}
-.card:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:0 0 20px #007bba35}
-.emoji{font-size:42px}
-.card h3{color:var(--blue);margin:10px 0}
-.card p{color:#bdcbe0;font-size:14px}
-.story{background:linear-gradient(135deg,#092444,#071225)}
-.story-box{max-width:750px;margin:auto;text-align:center;padding:30px;background:#0b1a30;border:1px solid #087dbb;border-radius:18px}
-.story-box h3{color:var(--blue);margin:10px}
-.story-box p{color:#c6d6e8;margin-bottom:18px}
-.library-item{background:#101f36;padding:20px;border-radius:12px;text-align:center;border:1px solid #203d5e}
-.library-item h3{color:var(--blue)}
-.contact{text-align:center;background:#091426}
-footer{text-align:center;padding:25px;color:#8da7c2;border-top:1px solid #173653}
-@media(max-width:600px){header{justify-content:center;gap:12px}nav{justify-content:center}.hero{min-height:420px}section{padding:45px 5%}}
-</style>
-</head>
-<body>
-<header>
-<div class="logo">العرباوي</div>
-<nav>
-<a href="#home">الرئيسية</a>
-<a href="#about">من نحن</a>
-<a href="#services">الخدمات</a>
-<a href="#anime">الأنيمي</a>
-<a href="#library">المكتبة</a>
-<a href="#contact">تواصل معنا</a>
-</nav>
-<button onclick="toggleLang()" id="langBtn">English</button>
-</header>
-
-<main>
-<section class="hero" id="home">
-<h1>مرحباً بك في <span>العرباوي</span></h1>
-<p>عالم التكنولوجيا والإبداع وصيانة الهواتف والأنيمي. اكتشف عالم العرباوي مع عودة العرباوي ومساعده رفيق.</p>
-<a href="#services" class="btn">اكتشف الموقع</a>
-</section>
-
-<section class="about" id="about">
-<div class="heading"><h2>عن العرباوي</h2><p>التكنولوجيا بروح الإبداع</p></div>
-<div class="about-content">
-<p>العرباوي AL-ARABAWI مساحة تجمع بين عالم صيانة الهواتف والتكنولوجيا والمحتوى الإبداعي والأنيمي. هدفنا تقديم تجربة مميزة وسهلة لكل زائر.</p>
-</div>
-</section>
-
-<section id="services">
-<div class="heading"><h2>خدماتنا</h2><p>كل ما تحتاجه في مكان واحد</p></div>
-<div class="cards">
-<div class="card"><div class="emoji">📱</div><h3>صيانة الموبايلات</h3><p>صيانة وإصلاح الهواتف ومتابعة الأعطال والحلول التقنية.</p></div>
-<div class="card"><div class="emoji">🛡️</div><h3>إكسسوارات</h3><p>جرابات واسكرينات وشواحن ومستلزمات الهواتف.</p></div>
-<div class="card"><div class="emoji">💻</div><h3>التكنولوجيا</h3><p>معلومات وشروحات ونصائح تقنية مفيدة.</p></div>
-<div class="card"><div class="emoji">🎬</div><h3>عالم الأنيمي</h3><p>شاهد مغامرات العرباوي ورفيق في عالم الصيانة.</p></div>
-</div>
-</section>
-
-<section class="story" id="anime">
-<div class="heading"><h2>مغامرات في محل الصيانة</h2><p>عالم عودة العرباوي ورفيق</p></div>
-<div class="story-box">
-<div class="emoji">🤖 📱</div>
-<h3>رفيق – المساعد الذكي</h3>
-<p>استعد لمغامرات مضحكة ومعلومات مفيدة عن الهواتف والصيانة مع عودة العرباوي وصديقه الوفي رفيق.</p>
-<p><strong>الحلقة الأولى: سر البطارية الحزينة</strong></p>
-<button onclick="alert('سيتم إضافة الحلقات قريباً')">مشاهدة الحلقات</button>
-</div>
-</section>
-
-<section id="library">
-<div class="heading"><h2>مكتبة العرباوي</h2><p>مساحة المحتوى والملفات والإبداعات</p></div>
-<div class="cards">
-<div class="library-item"><div class="emoji">🎥</div><h3>الفيديوهات</h3><p>محتوى العرباوي المرئي.</p></div>
-<div class="library-item"><div class="emoji">🖼️</div><h3>الصور</h3><p>معرض الصور والتصميمات.</p></div>
-<div class="library-item"><div class="emoji">📚</div><h3>المقالات</h3><p>المعلومات والشروحات التقنية.</p></div>
-</div>
-</section>
-
-<section class="contact" id="contact">
-<div class="heading"><h2>تواصل معنا</h2><p>يسعدنا تواجدك في عالم العرباوي</p></div>
-<p style="color:#c4d7ed;margin-bottom:20px">تابعنا على منصات التواصل الاجتماعي.</p>
-<a class="btn" href="https://www.facebook.com/" target="_blank">Facebook</a>
-<a class="btn" href="https://www.youtube.com/" target="_blank">YouTube</a>
-<a class="btn" href="https://www.tiktok.com/" target="_blank">TikTok</a>
-</section>
-
-<section id="admin">
-<div class="heading"><h2>إدارة الموقع</h2><p>لوحة إدارة العرباوي</p></div>
-<div class="story-box">
-<div class="emoji">🔐</div>
-<h3>عودة العرباوي – مدير الموقع</h3>
-<p>سيتم ربط تسجيل الدخول ولوحة الإدارة الآمنة وقاعدة البيانات في مرحلة إعداد النظام الخلفي.</p>
-<p>هذه نسخة الواجهة الأولية وليست نظام تسجيل دخول فعلياً.</p>
-</div>
-</section>
-</main>
-
-<footer>
-<p>© 2026 AL-ARABAWI | جميع الحقوق محفوظة</p>
-<p>صنع بكل إبداع ❤️ في العرباوي</p>
-</footer>
-
-<script>
-let english=false;
-function toggleLang(){
-english=!english;
-document.getElementById('langBtn').textContent=english?'العربية':'English';
-document.documentElement.lang=english?'en':'ar';
-document.documentElement.dir=english?'ltr':'rtl';
-const ar=['الرئيسية','من نحن','الخدمات','الأنيمي','المكتبة','تواصل معنا'];
-const en=['Home','About','Services','Anime','Library','Contact'];
-document.querySelectorAll('nav a').forEach((a,i)=>a.textContent=english?en[i]:ar[i]);
-document.querySelector('.hero h1').innerHTML=english?'Welcome to <span>AL-ARABAWI</span>':'مرحباً بك في <span>العرباوي</span>';
-document.querySelector('.hero p').textContent=english?'Technology, creativity, mobile repair and anime. Discover Al-Arabawi with Ouda and Rafiq.':'عالم التكنولوجيا والإبداع وصيانة الهواتف والأنيمي. اكتشف عالم العرباوي مع عودة العرباوي ومساعده رفيق.';
+function loadProjects(){
+ let projects=[];
+ try{projects=JSON.parse(localStorage.getItem("arabawi_projects")||"[]")}
+ catch(e){projects=[]}
+ const area=document.getElementById("projects");
+ if(!projects.length){
+  area.innerHTML='<div class="empty">لم تضف أي مشاريع بعد.</div>';
+  return;
+ }
+ area.innerHTML="";
+ projects.forEach(p=>{
+  const item=document.createElement("div");
+  item.className="project";
+  const title=document.createElement("strong");
+  title.textContent=p.name;
+  const details=document.createElement("p");
+  details.textContent=p.type+" — "+p.date;
+  item.append(title,details);
+  area.appendChild(item);
+ });
 }
+
+prepareBtn.addEventListener("click",()=>{
+ const type=document.getElementById("workType").value;
+ const name=document.getElementById("projectName").value.trim();
+ const idea=document.getElementById("idea").value.trim();
+
+ if(!name||!idea){
+  alert("من فضلك اكتب اسم المشروع وفكرته أولاً.");
+  return;
+ }
+
+ prepareBtn.disabled=true;
+ prepareBtn.textContent="رفيق يعمل...";
+ rafiqBox.classList.remove("complete");
+ robot.textContent="🤖";
+ document.getElementById("rafiqTitle").textContent="رفيق يستقبل فكرتك";
+ document.getElementById("rafiqMessage").textContent="جاري محاكاة تجهيز مشروعك التجريبي.";
+ progress.style.width="0%";
+
+ let value=0;
+ const timer=setInterval(()=>{
+  value+=5;
+  progress.style.width=value+"%";
+  statusText.textContent="تقدم التجهيز التجريبي: "+value+"%";
+
+  if(value>=100){
+   clearInterval(timer);
+   prepareBtn.disabled=false;
+   prepareBtn.textContent="إرسال الفكرة إلى رفيق";
+   rafiqBox.classList.add("complete");
+   robot.textContent="🤖❤️";
+   document.getElementById("rafiqTitle").textContent="اكتمل التجهيز التجريبي!";
+   document.getElementById("rafiqMessage").textContent="أحسنت! رفيق جهّز بيانات مشروعك في النسخة التجريبية.";
+   statusText.textContent="100% — اكتملت المحاكاة";
+
+   for(let i=0;i<8;i++){
+    const heart=document.createElement("span");
+    heart.className="heart";
+    heart.textContent="❤️";
+    heart.style.left=(15+Math.random()*70)+"%";
+    heart.style.top=(45+Math.random()*35)+"%";
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),1800);
+   }
+
+   try{
+    let projects=JSON.parse(localStorage.getItem("arabawi_projects")||"[]");
+    projects.unshift({
+     name:name,
+     type:type,
+     date:new Date().toLocaleDateString("ar-EG")
+    });
+    localStorage.setItem("arabawi_projects",JSON.stringify(projects.slice(0,30)));
+    loadProjects();
+   }catch(e){
+    statusText.textContent="اكتملت المحاكاة، لكن تعذر الحفظ المحلي.";
+   }
+  }
+ },100);
+});
+
+loadProjects();
 </script>
 </body>
 </html>
