@@ -76,6 +76,43 @@ document.querySelectorAll('.social-icons a').forEach(function(button) {
     }
   });
 });
+
+<div id="zoom-controls">
+  <button onclick="changeZoom(0.1)">+</button>
+  <button onclick="changeZoom(-0.1)">−</button>
+</div>
+
+<style>
+#zoom-controls {
+  position: fixed;
+  bottom: 90px;
+  left: 15px;
+  display: flex;
+  gap: 10px;
+  z-index: 9999;
+}
+
+#zoom-controls button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #168cff;
+  background: rgba(0, 140, 255, 0.25);
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+</style>
+
+<script>
+let pageZoom = 1;
+
+function changeZoom(amount) {
+  pageZoom = Math.min(1.5, Math.max(0.7, pageZoom + amount));
+  document.querySelector('main').style.zoom = pageZoom;
+}
+</script>
+
 </script>
 
     <img src="https://cdn.simpleicons.org/whatsapp/D4AF37" alt="WhatsApp">
