@@ -78,6 +78,17 @@ footer{text-align:center;color:#8298b5;font-size:13px;padding:30px}
 <div class="social-icons">
 
   <a href="https://wa.me/201095596065" target="_blank">
+    
+<script>
+document.querySelectorAll('.social-icons a').forEach(function(button) {
+  button.addEventListener('click', function() {
+    if (navigator.vibrate) {
+      navigator.vibrate(60);
+    }
+  });
+});
+</script>
+
     <img src="https://cdn.simpleicons.org/whatsapp/D4AF37" alt="WhatsApp">
     <span>واتساب</span>
   </a>
