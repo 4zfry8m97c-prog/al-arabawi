@@ -241,6 +241,11 @@ setLanguage(localStorage.getItem("arabawi-language") || "ar");
   font-weight: bold;
 }
 <script>
+}
+</style>
+
+<script>
+function setLanguage(lang) {
 function setLanguage(lang) {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
