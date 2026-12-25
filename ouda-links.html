@@ -70,6 +70,30 @@ border:2px solid #D4AF37;border-radius:30px;
 font-size:16px;font-weight:bold;">
 </button>
 
+<button onclick="sharePage()" 
+style="position:fixed;top:15px;left:15px;z-index:99999;
+background:#082f91;color:white;
+border:2px solid #D4AF37;
+border-radius:30px;padding:12px 20px;
+font-size:17px;font-weight:bold;">
+↗ مشاركة
+</button>
+
+<script>
+function sharePage() {
+  if (navigator.share) {
+    navigator.share({
+      title: 'عودة العرباوي',
+      text: 'تابع صفحتي الرسمية',
+      url: window.location.href
+    });
+  } else {
+    navigator.clipboard.writeText(window.location.href)
+      .then(() => alert('تم نسخ رابط الصفحة'));
+  }
+}
+</script>
+
 
 
 </button>
