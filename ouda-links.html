@@ -61,7 +61,16 @@ footer{text-align:center;color:#8298b5;font-size:13px;padding:30px}
   <img class="avatar" src="IMG_1985.jpeg" alt="شعار عوده العرباوي">
   <h1 data-ar="عودة العرباوي" data-en="Ouda Al-Arabawi">عودة العرباوي</h1>
  <p>أهلاً بيك في صفحتي الرسمية 🌟</p>
-<button id="langToggle" onclick="toggleLanguage()">
+
+<button id="langToggle"
+onclick="toggleLanguage()"
+style="position:fixed;top:15px;right:15px;z-index:99999;
+padding:12px 22px;background:#082f91;color:white;
+border:2px solid #D4AF37;border-radius:30px;
+font-size:16px;font-weight:bold;">
+English
+</button>
+
 
 English
 
@@ -161,6 +170,29 @@ function changeZoom(amount) {
   </a>
 
 </div>
+
+<script>
+function setLanguage(lang) {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-ar][data-en]").forEach(el => {
+    el.textContent = el.getAttribute("data-" + lang);
+  });
+
+  document.getElementById("langToggle").textContent =
+    lang === "ar" ? "English" : "العربية";
+
+  localStorage.setItem("arabawi-language", lang);
+}
+
+function toggleLanguage() {
+  const current = localStorage.getItem("arabawi-language") || "ar";
+  setLanguage(current === "ar" ? "en" : "ar");
+}
+
+setLanguage(localStorage.getItem("arabawi-language") || "ar");
+</script>
 
 <style>
 .social-icons {
