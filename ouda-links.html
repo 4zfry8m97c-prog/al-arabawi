@@ -210,11 +210,13 @@ function changeZoom(amount) {
   </a>
   
 <button type="button" class="cash-btn"
-onclick="toggleCashOptions()">
+onclick="
+const menu = document.getElementById('cashOptions');
+menu.style.display =
+getComputedStyle(menu).display === 'none' ? 'grid' : 'none';
+">
   💰
 </button>
-<div id="cashOptions" class="cash-options" style="display:none;">
-
   <a href="https://www.instapay.eg/" target="_blank">
     🟣 InstaPay
   </a>
