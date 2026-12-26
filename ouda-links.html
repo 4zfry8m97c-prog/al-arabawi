@@ -108,6 +108,39 @@ font-size:17px;font-weight:bold;">
 </button>
 
 <script>
+function openInstaPay() {
+  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  const appStore =
+    "https://apps.apple.com/eg/search?term=InstaPay";
+
+  const playStore =
+    "https://play.google.com/store/search?q=InstaPay&c=apps";
+
+  const appUrl = "instapay://";
+
+  const storeUrl = isIOS ? appStore : playStore;
+
+  let opened = false;
+
+  const start = Date.now();
+
+  const timer = setTimeout(() => {
+    if (!opened && Date.now() - start < 2500) {
+      window.location.href = storeUrl;
+    }
+  }, 1800);
+
+  document.addEventListener("visibilitychange", function checkApp() {
+    if (document.hidden) {
+      opened = true;
+      clearTimeout(timer);
+      document.removeEventListener("visibilitychange", checkApp);
+    }
+  });
+
+  window.location.href = appUrl;
+}
 function sharePage() {
   if (navigator.share) {
     navigator.share({
