@@ -4,183 +4,157 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d18">
-<title>عوده العرباوي | روابط التواصل</title>
+<title>عودة العرباوي | روابط التواصل</title>
+
 <style>
-.ouda-call {
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 16px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background: radial-gradient(circle at top, #12315b, #080d18 55%);
+}
+
+main {
+  max-width: 480px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  padding: 55px 10px 25px;
+}
+
+.avatar {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  margin: auto auto 18px;
+  display: block;
+  object-fit: cover;
+  border: 3px solid #65b7ff;
+  box-shadow: 0 0 30px #168cff66;
+}
+
+h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+header p {
+  color: #a9c9ed;
+}
+
+h2 {
+  font-size: 17px;
+  color: #7dbaff;
+  margin: 28px 5px 12px;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ouda-call,
+.top-button {
   position: fixed;
   top: 12px;
+  z-index: 99999;
+  padding: 10px 18px;
+  border: 2px solid #D4AF37;
+  border-radius: 30px;
+  background: #000;
+  color: #D4AF37;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.ouda-call {
   left: 50%;
   transform: translateX(-50%);
-  z-index: 99999;
+}
 
+#langToggle {
+  right: 12px;
+}
+
+#shareButton {
+  left: 12px;
+}
+
+.social-icons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 450px;
+  margin: 25px auto;
+}
+
+.social-icons a {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
-
-  background: #000;
+  gap: 10px;
+  padding: 14px 8px;
   color: #D4AF37;
-  border: 2px solid #D4AF37;
-  border-radius: 30px;
-  padding: 10px 25px;
-
-  font-size: 18px;
-  font-weight: bold;
+  background: #101010;
+  border: 1px solid #D4AF37;
+  border-radius: 12px;
   text-decoration: none;
-  white-space: nowrap;
-  box-shadow: 0 3px 15px #D4AF3766;
+  font-size: 14px;
+  font-weight: bold;
+  transition: .2s;
 }
-*{box-sizing:border-box}
-body{
-  margin:0;padding:25px 16px;min-height:100vh;
-  font-family:Arial,sans-serif;color:#fff;
-  background:radial-gradient(circle at top,#12315b,#080d18 55%);
-}
-main{max-width:480px;margin:auto}
-header{text-align:center;padding:35px 10px}
-.avatar{
- width:95px;height:95px;border-radius:50%;
- margin:auto auto 18px;display:grid;place-items:center;
- background:linear-gradient(135deg,#168cff,#06418d);
- border:3px solid #65b7ff;font-size:38px;font-weight:bold;
- box-shadow:0 0 30px #168cff66;
-}
-h1{font-size:30px;margin:10px 0}
-header p{color:#a9c9ed}
-h2{font-size:17px;color:#7dbaff;margin:28px 5px 12px}
-a{
- display:flex;align-items:center;gap:14px;
- text-decoration:none;color:white;
- background:#111d30;border:1px solid #29466b;
- border-radius:15px;padding:16px;margin:10px 0;
- font-size:17px;font-weight:bold;
- transition:.2s;
-}
-a:active{transform:scale(.98);background:#18365b}
-.symbol{
- width:40px;height:40px;border-radius:12px;
- display:grid;place-items:center;background:#1d3e68;
- font-size:19px;
-}
-footer{text-align:center;color:#8298b5;font-size:13px;padding:30px}
 
 .social-icons a:active {
-  transform: scale(0.94);
-  background: rgba(0, 140, 255, 0.25);
-  color: #ffffff;
+  transform: scale(.94);
+  background: #18365b;
+  color: white;
   border-color: #168cff;
-  box-shadow: 0 0 15px rgba(0, 140, 255, 0.45);
-}
-@media (hover: none) {
-  .social-icons a {
-    -webkit-tap-highlight-color: transparent;
-  }
 }
 
-</style>
-</head>
-<body>
-
-<a href="tel:+201095596065" class="ouda-call">
-  ☎️ عودة
-</a>
-<main>
-<header>
-  <img class="avatar" src="IMG_1985.jpeg" alt="شعار عوده العرباوي">
-  <h1 data-ar="عودة العرباوي" data-en="Ouda Al-Arabawi">عودة العرباوي</h1>
- <p>أهلاً بيك في صفحتي الرسمية 🌟</p>
-
-<button id="langToggle"
-onclick="toggleLanguage()"
-style="position:fixed;top:15px;right:15px;z-index:99999;
-padding:12px 22px;background:#082f91;color:white;
-border:2px solid #D4AF37;border-radius:30px;
-font-size:16px;font-weight:bold;">
-</button>
-
-<button onclick="sharePage()" 
-style="position:fixed;top:15px;left:15px;z-index:99999;
-background:#082f91;color:white;
-border:2px solid #D4AF37;
-border-radius:30px;padding:12px 20px;
-font-size:17px;font-weight:bold;">
-↗ مشاركة
-</button>
-
-<script>
-function openInstaPay() {
-  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-
-  const appStore =
-    "https://apps.apple.com/eg/search?term=InstaPay";
-
-  const playStore =
-    "https://play.google.com/store/search?q=InstaPay&c=apps";
-
-  const appUrl = "instapay://";
-
-  const storeUrl = isIOS ? appStore : playStore;
-
-  let opened = false;
-
-  const start = Date.now();
-
-  const timer = setTimeout(() => {
-    if (!opened && Date.now() - start < 2500) {
-      window.location.href = storeUrl;
-    }
-  }, 1800);
-
-  document.addEventListener("visibilitychange", function checkApp() {
-    if (document.hidden) {
-      opened = true;
-      clearTimeout(timer);
-      document.removeEventListener("visibilitychange", checkApp);
-    }
-  });
-
-  window.location.href = appUrl;
+.social-icons img {
+  width: 23px;
+  height: 23px;
 }
-function sharePage() {
-  if (navigator.share) {
-    navigator.share({
-      title: 'عودة العرباوي',
-      text: 'تابع صفحتي الرسمية',
-      url: window.location.href
-    });
-  } else {
-    navigator.clipboard.writeText(window.location.href)
-      .then(() => alert('تم نسخ رابط الصفحة'));
-  }
+
+.cash-btn,
+.cash-options button {
+  width: 100%;
+  padding: 15px;
+  margin: 7px 0;
+  border: 1px solid #D4AF37;
+  border-radius: 15px;
+  background: #111d30;
+  color: #D4AF37;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
 }
-</script>
 
+.cash-options {
+  display: none;
+  margin-top: 10px;
+}
 
+.cash-options.show {
+  display: grid;
+  gap: 8px;
+}
 
-</button>
+.cash-options button:active,
+.cash-btn:active {
+  transform: scale(.97);
+  background: #18365b;
+}
 
-</header>
-
-
-<div class="social-icons">
-
-  <a href="https://wa.me/201095596065" target="_blank">
-    
-<script>
-document.querySelectorAll('.social-icons a').forEach(function(button) {
-  button.addEventListener('click', function() {
-    if (navigator.vibrate) {
-      navigator.vibrate(60);
-    }
-  });
-});
-
-<div id="zoom-controls">
-  <button onclick="changeZoom(0.1)">+</button>
-  <button onclick="changeZoom(-0.1)">−</button>
-</div>
-
-<style>
 #zoom-controls {
   position: fixed;
   bottom: 90px;
@@ -195,182 +169,253 @@ document.querySelectorAll('.social-icons a').forEach(function(button) {
   height: 48px;
   border-radius: 50%;
   border: 1px solid #168cff;
-  background: rgba(0, 140, 255, 0.25);
+  background: #18365b;
   color: white;
   font-size: 28px;
-  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  color: #8298b5;
+  font-size: 13px;
+  padding: 30px;
 }
 </style>
+</head>
+
+<body>
+
+<a href="tel:+201095596065" class="ouda-call">
+☎️ عودة
+</a>
+
+<button id="langToggle" class="top-button">
+English
+</button>
+
+<button id="shareButton" class="top-button">
+↗ مشاركة
+</button>
+
+<main>
+
+<header>
+
+<img class="avatar"
+src="IMG_1985.jpeg"
+alt="شعار عودة العرباوي">
+
+<h1 data-ar="عودة العرباوي"
+data-en="Ouda Al-Arabawi">
+عودة العرباوي
+</h1>
+
+<p data-ar="أهلاً بيك في صفحتي الرسمية 🌟"
+data-en="Welcome to my official page 🌟">
+أهلاً بيك في صفحتي الرسمية 🌟
+</p>
+
+</header>
+
+<h2>روابط التواصل</h2>
+
+<div class="social-icons">
+
+<a href="https://wa.me/201095596065" target="_blank" rel="noopener">
+<img src="https://cdn.simpleicons.org/whatsapp/D4AF37" alt="">
+<span>واتساب</span>
+</a>
+
+<a href="https://www.tiktok.com/@ouda.ouda0" target="_blank" rel="noopener">
+<img src="https://cdn.simpleicons.org/tiktok/D4AF37" alt="">
+<span>تيك توك</span>
+</a>
+
+<a href="https://www.facebook.com/share/1H4Qf3QMAd/?mibextid=wwXIfr" target="_blank" rel="noopener">
+<img src="https://cdn.simpleicons.org/facebook/D4AF37" alt="">
+<span>فيسبوك</span>
+</a>
+
+<a href="https://t.me/odayIb" target="_blank" rel="noopener">
+<img src="https://cdn.simpleicons.org/telegram/D4AF37" alt="">
+<span>تليجرام</span>
+</a>
+
+<a href="https://www.instagram.com/ibrahiemouda/" target="_blank" rel="noopener">
+<img src="https://cdn.simpleicons.org/instagram/D4AF37" alt="">
+<span>إنستجرام</span>
+</a>
+
+<a href="https://x.com/ankdsvs8kdixdyt" target="_blank" rel="noopener">
+<img src="https://cdn.simpleicons.org/x/D4AF37" alt="">
+<span>منصة X</span>
+</a>
+
+</div>
+
+<h2>طرق الدفع</h2>
+
+<button type="button" class="cash-btn" id="cashToggle">
+💰 اختيار طريقة الدفع
+</button>
+
+<div id="cashOptions" class="cash-options">
+
+<button type="button" onclick="openInstaPay()">
+🟣 InstaPay
+</button>
+
+<button type="button" onclick="payWallet('Vodafone Cash')">
+🔴 Vodafone Cash
+</button>
+
+<button type="button" onclick="payWallet('Orange Cash')">
+🟠 Orange Cash
+</button>
+
+<button type="button" onclick="payWallet('e& Cash')">
+🟢 e& Cash
+</button>
+
+<button type="button" onclick="payWallet('WE Pay')">
+🔵 WE Pay
+</button>
+
+</div>
+
+<p style="text-align:center;color:#aaa;line-height:1.8">
+رقم التحويل للمحافظ:
+<strong dir="ltr">01044495465</strong>
+<br>
+اختر المحفظة لنسخ رقم التحويل.
+</p>
+
+<div id="zoom-controls">
+<button type="button" onclick="changeZoom(0.1)">+</button>
+<button type="button" onclick="changeZoom(-0.1)">−</button>
+</div>
+
+<footer>
+© 2026 👑 عودة 🦅 العرباوي
+</footer>
+
+</main>
 
 <script>
+
+// فتح وإغلاق قائمة الدفع
+document.getElementById("cashToggle").addEventListener("click", function() {
+  document.getElementById("cashOptions").classList.toggle("show");
+});
+
+// InstaPay
+function openInstaPay() {
+  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  const storeUrl = isIOS
+    ? "https://apps.apple.com/eg/search?term=InstaPay"
+    : "https://play.google.com/store/search?q=InstaPay&c=apps";
+
+  let switched = false;
+
+  function onVisibility() {
+    if (document.hidden) {
+      switched = true;
+      clearTimeout(timer);
+    }
+  }
+
+  document.addEventListener("visibilitychange", onVisibility);
+
+  const timer = setTimeout(function() {
+    document.removeEventListener("visibilitychange", onVisibility);
+    if (!switched) {
+      window.location.href = storeUrl;
+    }
+  }, 1800);
+
+  window.location.href = "instapay://";
+}
+
+// المحافظ
+function payWallet(name) {
+  const number = "01044495465";
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(number)
+      .then(function() {
+        alert("تم نسخ رقم الدفع: " + number +
+              "\nطريقة الدفع: " + name);
+      })
+      .catch(function() {
+        alert("رقم الدفع: " + number +
+              "\nطريقة الدفع: " + name);
+      });
+  } else {
+    alert("رقم الدفع: " + number +
+          "\nطريقة الدفع: " + name);
+  }
+}
+
+// مشاركة الصفحة
+function sharePage() {
+  if (navigator.share) {
+    navigator.share({
+      title: "عودة العرباوي",
+      text: "تابع صفحتي الرسمية",
+      url: window.location.href
+    }).catch(function(){});
+  } else {
+    prompt("انسخ رابط الصفحة:", window.location.href);
+  }
+}
+
+document.getElementById("shareButton")
+  .addEventListener("click", sharePage);
+
+// تغيير اللغة
+function setLanguage(lang) {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-ar][data-en]").forEach(function(el) {
+    el.textContent = el.getAttribute("data-" + lang);
+  });
+
+  document.getElementById("langToggle").textContent =
+    lang === "ar" ? "English" : "العربية";
+
+  localStorage.setItem("arabawi-language", lang);
+}
+
+document.getElementById("langToggle")
+  .addEventListener("click", function() {
+    const current = localStorage.getItem("arabawi-language") || "ar";
+    setLanguage(current === "ar" ? "en" : "ar");
+  });
+
+setLanguage(localStorage.getItem("arabawi-language") || "ar");
+
+// التكبير والتصغير
 let pageZoom = 1;
 
 function changeZoom(amount) {
   pageZoom = Math.min(1.5, Math.max(0.7, pageZoom + amount));
-  document.querySelector('main').style.zoom = pageZoom;
+  document.querySelector("main").style.zoom = pageZoom;
 }
-</script>
 
-</script>
-
-    <img src="https://cdn.simpleicons.org/whatsapp/D4AF37" alt="WhatsApp">
-    <span>واتساب</span>
-  </a>
-
-  <a href="https://www.tiktok.com/@ouda.ouda0" target="_blank">
-    <img src="https://cdn.simpleicons.org/tiktok/D4AF37" alt="TikTok">
-    <span>تيك توك</span>
-  </a>
-
-  <a href="https://www.facebook.com/share/1H4Qf3QMAd/?mibextid=wwXIfr" target="_blank">
-    <img src="https://cdn.simpleicons.org/facebook/D4AF37" alt="Facebook">
-    <span>فيسبوك</span>
-  </a>
-
-  <a href="https://t.me/odayIb" target="_blank">
-    <img src="https://cd.simpleicons.org/telegram/D4AF37" alt="Telegram">
-    <span>تليجرام</span>
-  </a>
-
-  <a href="https://www.instagram.com/ibrahiemouda/" target="_blank">
-    <img src="https://cdn.simpleicons.org/instagram/D4AF37" alt="Instagram">
-    <span>إنستجرام</span>
-  </a>
-
-  <a href="https://x.com/ankdsvs8kdixdyt" target="_blank">
-    <img src="https://cdn.simpleicons.org/x/D4AF37" alt="X">
-    <span>منصة X</span>
-<button type="button" class="cash-btn"
-onclick="document.getElementById('cashOptions').style.display =
-document.getElementById('cashOptions').style.display === 'grid'
-? 'none' : 'grid';">
-  💰
-</button>
-
-<div id="cashOptions" class="cash-options"
-style="display:none;">
-
-  <button type="button" onclick="openInstaPay()">
-  🟣 InstaPay
-</button>
-  <button onclick="payWallet('Vodafone Cash')">Vodafone Cash</button>
-  <button onclick="payWallet('Orange Cash')">Orange Cash</button>
-  <button onclick="payWallet('e& Cash')">e& Cash</button>
-  <button onclick="payWallet('WE Pay')">WE Pay</button>
-
-</div>
-
-<script>
-function payWallet(name) {
-  navigator.clipboard.writeText('01044495465')
-  .then(() => {
-    alert('تم نسخ رقم الدفع 01044495465\\nطريقة الدفع: ' + name);
-  })
-  .catch(() => {
-    alert('رقم الدفع: 01044495465');
+// اهتزاز الأزرار
+document.querySelectorAll("button, .social-icons a")
+.forEach(function(element) {
+  element.addEventListener("click", function() {
+    if (navigator.vibrate) {
+      navigator.vibrate(60);
+    }
   });
-}
-</script>
-
-<script>
-function setLanguage(lang) {
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-
-  document.querySelectorAll("[data-ar][data-en]").forEach(el => {
-    el.textContent = el.getAttribute("data-" + lang);
-  });
-
-  document.getElementById("langToggle").textContent =
-    lang === "ar" ? "English" : "العربية";
-
-  localStorage.setItem("arabawi-language", lang);
-}
-
-function toggleLanguage() {
-  const current = localStorage.getItem("arabawi-language") || "ar";
-  setLanguage(current === "ar" ? "en" : "ar");
-}
-
-setLanguage(localStorage.getItem("arabawi-language") || "ar");
-</script>
-
-<style>
-.social-icons {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-  max-width: 450px;
-  margin: 25px auto;
-}
-
-.social-icons a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 12px 8px;
-  color: #D4AF37;
-  background: #101010;
-  border: 1px solid #D4AF37;
-  border-radius: 12px;
-  text-decoration: none;
-  font-size: 14px;
-  transition: 0.3s;
-}
-
-.social-icons a:hover {
-  background: #D4AF37;
-  color: #000;
-  transform: translateY(-3px);
-}
-
-.social-icons img {
-  width: 23px;
-  height: 23px;
-}
-
-.payment-icon {
-  width: 25px;
-  height: 25px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #D4AF37;
-  border-radius: 50%;
-  font-size: 11px;
-  font-weight: bold;
-}
-</style>
-
-<script>
-function setLanguage(lang) {
-function setLanguage(lang) {
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-
-  document.querySelectorAll("[data-ar][data-en]").forEach(el => {
-    el.textContent = el.getAttribute("data-" + lang);
-  });
-
-  document.getElementById("langToggle").textContent =
-    lang === "ar" ? "English" : "العربية";
-
-  localStorage.setItem("arabawi-language", lang);
-}
-
-function toggleLanguage() {
-  const current = localStorage.getItem("arabawi-language") || "ar";
-  setLanguage(current === "ar" ? "en" : "ar");
-}
-
-window.addEventListener("DOMContentLoaded", () => {
-  setLanguage(localStorage.getItem("arabawi-language") || "ar");
 });
+
 </script>
 
-
-<footer>© 2026  👑عوده🦅العرباوي</footer>
-</main>
 </body>
 </html>
