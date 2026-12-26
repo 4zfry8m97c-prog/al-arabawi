@@ -396,10 +396,7 @@ document.getElementById("langToggle")
   });
 
 setLanguage(localStorage.getItem("arabawi-language") || "ar");
-
-// التكبير والتصغير
-let pageZoom = 1;
-
+ 
 function changeZoom(amount) {
   pageZoom = Math.min(1.5, Math.max(0.7, pageZoom + amount));
   document.querySelector("main").style.zoom = pageZoom;
