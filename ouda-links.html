@@ -217,7 +217,9 @@ document.getElementById('cashOptions').style.display === 'grid'
 <div id="cashOptions" class="cash-options"
 style="display:none;">
 
-  <button onclick="payWallet('InstaPay')">🟣 InstaPay</button>
+  <button type="button" onclick="openInstaPay()">
+  🟣 InstaPay
+</button>
   <button onclick="payWallet('Vodafone Cash')">Vodafone Cash</button>
   <button onclick="payWallet('Orange Cash')">Orange Cash</button>
   <button onclick="payWallet('e& Cash')">e& Cash</button>
