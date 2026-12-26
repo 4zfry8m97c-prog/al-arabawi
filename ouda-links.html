@@ -207,37 +207,36 @@ function changeZoom(amount) {
   <a href="https://x.com/ankdsvs8kdixdyt" target="_blank">
     <img src="https://cdn.simpleicons.org/x/D4AF37" alt="X">
     <span>منصة X</span>
-  </a>
-
 <button type="button" class="cash-btn"
-onclick="
-const menu = document.getElementById('cashOptions');
-menu.style.display =
-getComputedStyle(menu).display === 'none' ? 'grid' : 'none';
-">
+onclick="document.getElementById('cashOptions').style.display =
+document.getElementById('cashOptions').style.display === 'grid'
+? 'none' : 'grid';">
   💰
 </button>
-  <a href="https://www.instapay.eg/" target="_blank">
-    🟣 InstaPay
-  </a>
 
-  <a href="https://web.vodafone.com.eg/" target="_blank">
-    Vodafone Cash
-  </a>
+<div id="cashOptions" class="cash-options"
+style="display:none;">
 
-  <a href="https://www.orange.eg/" target="_blank">
-    Orange Cash
-  </a>
+  <button onclick="payWallet('InstaPay')">🟣 InstaPay</button>
+  <button onclick="payWallet('Vodafone Cash')">Vodafone Cash</button>
+  <button onclick="payWallet('Orange Cash')">Orange Cash</button>
+  <button onclick="payWallet('e& Cash')">e& Cash</button>
+  <button onclick="payWallet('WE Pay')">WE Pay</button>
 
-  <a href="https://www.etisalat.eg/" target="_blank">
-    e& Cash
-  </a>
+</div>
 
-  <a href="https://te.eg/" target="_blank">
-    WE Pay
-  </a>
+<script>
+function payWallet(name) {
+  navigator.clipboard.writeText('01044495465')
+  .then(() => {
+    alert('تم نسخ رقم الدفع 01044495465\\nطريقة الدفع: ' + name);
+  })
+  .catch(() => {
+    alert('رقم الدفع: 01044495465');
+  });
+}
+</script>
 
-window.location.href = storeUrl;
 <script>
 function setLanguage(lang) {
   document.documentElement.lang = lang;
