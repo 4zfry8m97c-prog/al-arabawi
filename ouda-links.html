@@ -106,13 +106,49 @@ button, a {
   left: 12px;
 }
 
+
 .social-icons {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
   max-width: 450px;
   margin: 25px auto;
 }
+
+.social-icons a {
+  min-width: 0;
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px;
+  color: #D4AF37;
+  background: #101010;
+  border: 2px solid #D4AF37;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.social-icons a:active {
+  transform: scale(.96);
+  background: #18365b;
+  color: white;
+}
+
+.social-icons img {
+  width: 38px !important;
+  height: 38px !important;
+  max-width: 38px !important;
+  max-height: 38px !important;
+  object-fit: contain !important;
+  display: block;
+  flex-shrink: 0;
+}
+
 
 .social-icons a {
   display: flex;
