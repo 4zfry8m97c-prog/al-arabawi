@@ -369,6 +369,53 @@ e& Cash
 WE Pay
 </button>
 
+<!-- Telda -->
+<button type="button" class="cash-btn"
+  onclick="document.getElementById('teldaQR').style.display='flex'">
+
+  <img
+    src="telda-logo.png"
+    alt="Telda"
+    style="width:55px;height:55px;object-fit:contain;"
+  >
+  Telda
+</button>
+
+<!-- Fawry -->
+<button type="button" class="cash-btn"
+  onclick="alert('فوري\nرقم الدفع: 01044495465\nالاسم: إبراهيم ع إ')">
+
+  <img
+    src="fawry-logo.png"
+    alt="Fawry"
+    style="width:55px;height:55px;object-fit:contain;"
+  >
+  Fawry
+</button>
+
+<!-- Telda QR -->
+<div id="teldaQR"
+  style="display:none;position:fixed;inset:0;
+  background:#000d;z-index:99999;
+  align-items:center;justify-content:center;">
+
+  <div style="background:white;padding:15px;
+  border-radius:18px;text-align:center;">
+
+    <img src="telda-qr.png"
+      alt="Telda QR"
+      style="width:260px;max-width:80vw;">
+
+    <p style="color:black;font-weight:bold;">امسح كود Telda للدفع</p>
+
+    <button type="button"
+      onclick="document.getElementById('teldaQR').style.display='none'">
+      إغلاق
+    </button>
+
+  </div>
+</div>
+
 </div>
 
 <p style="text-align:center;color:#aaa;line-height:1.8">
