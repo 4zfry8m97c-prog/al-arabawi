@@ -187,10 +187,7 @@ button, a {
 .cash-btn:active {
   transform: scale(.97);
   background: #18365b;
-}
-#zoom-controls {
-  display: none !important;
-}
+
 footer {
   text-align: center;
   color: #8298b5;
@@ -616,10 +613,6 @@ document.getElementById("langToggle").onclick = function() {
 
 setLanguage(currentLanguage);
 
-function changeZoom(amount) {
-  pageZoom = Math.min(1.5, Math.max(0.7, pageZoom + amount));
-  document.querySelector("main").style.zoom = pageZoom;
-}
 
 // اهتزاز الأزرار
 document.querySelectorAll("button, .social-icons a")
