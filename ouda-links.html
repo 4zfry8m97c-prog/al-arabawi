@@ -493,28 +493,83 @@ document.getElementById("shareButton")
   .addEventListener("click", sharePage);
 
 // تغيير اللغة
+// 🌐 نظام اللغة العربية والإنجليزية
+const translations = {
+  "روابط التواصل": "Social Links",
+  "طرق الدفع": "Payment Methods",
+  "اختيار طريقة الدفع": "Choose Payment Method",
+  "مشاركة": "Share",
+  "عودة": "Ouda",
+  "العرباوي": "Al-Arabawi",
+  "فيسبوك": "Facebook",
+  "تليجرام": "Telegram",
+  "إنستجرام": "Instagram",
+  "منصة X": "Platform X",
+  "Vodafone Cash": "Vodafone Cash",
+  "Orange Cash": "Orange Cash",
+  "رقم التحويل للمحافظ": "Wallet Transfer Number",
+  "اختر المحفظة لنسخ رقم التحويل": "Choose a wallet to copy the transfer number",
+  "إغلاق": "Close",
+  "تابع صفحتي الرسمية": "Follow my official page",
+  "English": "العربية",
+  "العربية": "English"
+};
+
+let currentLanguage = localStorage.getItem("arabawi-language") || "ar";
+
 function setLanguage(lang) {
+  currentLanguage = lang;
+
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
-  document.querySelectorAll("[data-ar][data-en]").forEach(function(el) {
-    el.textContent = el.getAttribute("data-" + lang);
+  document.querySelectorAll("[data-ar]").forEach(el => {
+    el.textContent = lang === "ar"
+      ? el.getAttribute("data-ar")
+      : el.getAttribute("data-en") || el.getAttribute("data-ar");
   });
 
-  document.getElementById("langToggle").textContent =
-    lang === "ar" ? "English" : "العربية";
+  const walker = document.createTreeWalker(
+    document.body,
+    NodeFilter.SHOW_TEXT
+  );
+
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+
+  nodes.forEach(node => {
+    const original = node.textContent.trim();
+    if (!original) return;
+
+    if (lang === "en" && translations[original]) {
+      node.textContent = node.textContent.replace(
+        original, translations[original]
+      );
+    } else if (lang === "ar") {
+      const reverse = Object.fromEntries(
+        Object.entries(translations).map(([a, b]) => [b, a])
+      );
+
+      if (reverse[original]) {
+        node.textContent = node.textContent.replace(
+          original, reverse[original]
+        );
+      }
+    }
+  });
+
+  const btn = document.getElementById("langToggle");
+  if (btn) btn.textContent = "🌐 " + (lang === "ar" ? "English" : "العربية");
 
   localStorage.setItem("arabawi-language", lang);
 }
 
-document.getElementById("langToggle")
-  .addEventListener("click", function() {
-    const current = localStorage.getItem("arabawi-language") || "ar";
-    setLanguage(current === "ar" ? "en" : "ar");
-  });
+document.getElementById("langToggle").onclick = function() {
+  setLanguage(currentLanguage === "ar" ? "en" : "ar");
+};
 
-setLanguage(localStorage.getItem("arabawi-language") || "ar");
- 
+setLanguage(currentLanguage);
+
 function changeZoom(amount) {
   pageZoom = Math.min(1.5, Math.max(0.7, pageZoom + amount));
   document.querySelector("main").style.zoom = pageZoom;
