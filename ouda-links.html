@@ -77,7 +77,6 @@ button, a {
   -webkit-tap-highlight-color: transparent;
 }
 
-.ouda-call,
 .top-button {
   position: fixed;
   top: 12px;
@@ -85,7 +84,7 @@ button, a {
   padding: 10px 18px;
   border: 2px solid #D4AF37;
   border-radius: 30px;
-  background: #000;
+  background: #131C2E;
   color: #D4AF37;
   font-size: 16px;
   font-weight: bold;
@@ -94,6 +93,7 @@ button, a {
 }
 
 .ouda-call {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -102,7 +102,7 @@ button, a {
   height: 85px;
   margin: 25px auto 20px;
   padding: 10px 20px;
-  background: #000;
+  background: #131C2E;
   color: #D4AF37;
   border: 2px solid #D4AF37;
   border-radius: 20px;
@@ -111,6 +111,11 @@ button, a {
   text-decoration: none;
   box-sizing: border-box;
   cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ouda-call:active {
+  transform: scale(0.96);
 }
 
 #langToggle {
