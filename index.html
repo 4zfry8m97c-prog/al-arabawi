@@ -468,10 +468,16 @@ const managerDB = window.supabase.createClient(
   "sb_publishable_L_ShMvGixM-BIOuyXrt4OA_-4fdLRZm"
 );
 
+
 async function managerLogin() {
-  const email = document.getElementById("managerEmail").value;
+  const email = document.getElementById("managerEmail").value.trim();
   const password = document.getElementById("managerPassword").value;
   const status = document.getElementById("managerStatus");
+
+  if (!email || !password) {
+    status.textContent = "اكتب البريد وكلمة المرور أولاً.";
+    return;
+  }
 
   status.textContent = "جارٍ التحقق...";
 
@@ -480,7 +486,7 @@ async function managerLogin() {
     password
   });
 
-  if (error) {
+  if (error || !data.user) {
     status.textContent = "بيانات الدخول غير صحيحة.";
     return;
   }
@@ -493,16 +499,26 @@ async function managerLogin() {
     return;
   }
 
+  document.getElementById("managerLoginBox").hidden = true;
   document.getElementById("managerPanel").hidden = false;
-  status.textContent = "تم تسجيل الدخول بنجاح 👑";
+
+  status.textContent = "أهلاً بك يا مدير العرباوي 👑";
 }
 
 async function managerLogout() {
-  await managerDB.auth.signOut();
+  const { error } = await managerDB.auth.signOut();
+
+  if (error) {
+    alert("تعذر تسجيل الخروج.");
+    return;
+  }
+
   document.getElementById("managerPanel").hidden = true;
-  document.getElementById("managerStatus").textContent =
-    "تم تسجيل الخروج.";
+  document.getElementById("managerLoginBox").hidden = false;
+  document.getElementById("managerPassword").value = "";
+  document.getElementById("managerStatus").textContent = "تم تسجيل الخروج.";
 }
+
 </script>
 </body>
 </html>
