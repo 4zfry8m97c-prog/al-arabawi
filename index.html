@@ -314,6 +314,51 @@ footer{
  <p>© <span id="year"></span> العرباوي AL-ARABAWI</p>
  <p>صنع بكل إبداع ❤️</p>
 </footer>
+
+<!-- لوحة دخول المدير -->
+<section id="managerLoginBox" style="padding:40px 15px;background:#091426;">
+  <div class="studio-box">
+    <h2 style="text-align:center;color:#00baff;">👑 دخول المدير</h2>
+
+    <label>البريد الإلكتروني</label>
+    <input id="managerEmail" type="email"
+      placeholder="البريد الإلكتروني" autocomplete="username">
+
+    <label>كلمة المرور</label>
+    <input id="managerPassword" type="password"
+      placeholder="كلمة المرور" autocomplete="current-password">
+
+    <button class="btn" onclick="managerLogin()"
+      style="width:100%;margin-top:20px;">
+      تسجيل دخول المدير
+    </button>
+
+    <p id="managerStatus" class="status"
+      style="text-align:center;margin-top:15px;"></p>
+  </div>
+</section>
+
+<!-- لوحة تحكم المدير -->
+<section id="managerPanel" hidden style="padding:30px 15px;">
+  <div class="studio-box">
+    <h2 style="color:#00baff;text-align:center;">
+      👑 لوحة تحكم العرباوي
+    </h2>
+
+    <div class="cards" style="margin-top:20px;">
+      <div class="card">🔔 متابعة كل جديد</div>
+      <div class="card">👥 إدارة المستخدمين</div>
+      <div class="card">📁 إدارة المشاريع</div>
+      <div class="card">📊 الإحصائيات</div>
+    </div>
+
+    <button class="btn" onclick="managerLogout()"
+      style="margin-top:25px;width:100%;">
+      تسجيل الخروج
+    </button>
+  </div>
+</section>
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const menuBtn=document.getElementById("menuBtn");
