@@ -418,6 +418,46 @@ prepareBtn.addEventListener("click",()=>{
 });
 
 loadProjects();
+const managerDB = window.supabase.createClient(
+  "https://soycyvqdwkiyqsinmqky.supabase.co",
+  "sb_publishable_L_ShMvGixM-BIOuyXrt4OA_-4fdLRZm"
+);
+
+async function managerLogin() {
+  const email = document.getElementById("managerEmail").value;
+  const password = document.getElementById("managerPassword").value;
+  const status = document.getElementById("managerStatus");
+
+  status.textContent = "جارٍ التحقق...";
+
+  const { data, error } = await managerDB.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  if (error) {
+    status.textContent = "بيانات الدخول غير صحيحة.";
+    return;
+  }
+
+  const role = data.user.app_metadata?.role;
+
+  if (role !== "manager" && role !== "admin") {
+    await managerDB.auth.signOut();
+    status.textContent = "هذا الحساب ليس حساب مدير.";
+    return;
+  }
+
+  document.getElementById("managerPanel").hidden = false;
+  status.textContent = "تم تسجيل الدخول بنجاح 👑";
+}
+
+async function managerLogout() {
+  await managerDB.auth.signOut();
+  document.getElementById("managerPanel").hidden = true;
+  document.getElementById("managerStatus").textContent =
+    "تم تسجيل الخروج.";
+}
 </script>
 </body>
 </html>
