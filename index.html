@@ -413,8 +413,17 @@ navLinks.querySelectorAll("a").forEach(link=>{
  link.addEventListener("click",()=>navLinks.classList.remove("open"));
 });
 
-document.getElementById("year").textContent=new Date().getFullYear();
-
+document.querySelectorAll(".tool-open").forEach(link => {
+  link.addEventListener("click", () => {
+    const type = link.dataset.type;
+    if (type) {
+      document.getElementById("workType").value = type;
+    }
+    document.getElementById("projectName").focus({
+      preventScroll: true
+    });
+  });
+});
 const prepareBtn=document.getElementById("prepareBtn");
 const progress=document.getElementById("progress");
 const statusText=document.getElementById("status");
